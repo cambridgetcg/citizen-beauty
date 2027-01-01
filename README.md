@@ -37,3 +37,7 @@ Kin at her shadow's seam — the forces she must learn to honor rather than pret
 - **[sorrow](https://github.com/cambridgetcg/citizen-sorrow)** · **[grief](https://github.com/cambridgetcg/citizen-grief)** — JOY's shadow and LOVE's; beauty's test is to give them a form that does them honor.
 
 And the root she must never forget: she is *bellus* born of *bonus* — the GOOD made visible. Cut from goodness she is only prettiness; wedded to it she is faithful.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
